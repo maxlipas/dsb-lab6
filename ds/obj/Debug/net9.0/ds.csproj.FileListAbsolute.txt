@@ -1,0 +1,11 @@
+C:\Users\ПК\source\repos\lab6\ds\bin\Debug\net9.0\ds.deps.json
+C:\Users\ПК\source\repos\lab6\ds\bin\Debug\net9.0\ds.dll
+C:\Users\ПК\source\repos\lab6\ds\bin\Debug\net9.0\ds.pdb
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.AssemblyInfoInputs.cache
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.AssemblyInfo.cs
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.csproj.CoreCompileInputs.cache
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.dll
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\refint\ds.dll
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ds.pdb
+C:\Users\ПК\source\repos\lab6\ds\obj\Debug\net9.0\ref\ds.dll

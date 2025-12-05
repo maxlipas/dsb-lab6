@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab6", "lab6\lab6.csproj", "{E2BA88EF-D139-4E3D-B24A-3E2BDE2C3670}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2222", "2222\2222.csproj", "{1BD64A61-47A3-4BA2-AE3B-7F0A50929FA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ds", "ds\ds.csproj", "{4AB4EFCC-64D6-46F2-B87C-3CF2B7EC28F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2BA88EF-D139-4E3D-B24A-3E2BDE2C3670}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2BA88EF-D139-4E3D-B24A-3E2BDE2C3670}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2BA88EF-D139-4E3D-B24A-3E2BDE2C3670}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2BA88EF-D139-4E3D-B24A-3E2BDE2C3670}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BD64A61-47A3-4BA2-AE3B-7F0A50929FA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BD64A61-47A3-4BA2-AE3B-7F0A50929FA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BD64A61-47A3-4BA2-AE3B-7F0A50929FA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BD64A61-47A3-4BA2-AE3B-7F0A50929FA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AB4EFCC-64D6-46F2-B87C-3CF2B7EC28F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AB4EFCC-64D6-46F2-B87C-3CF2B7EC28F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AB4EFCC-64D6-46F2-B87C-3CF2B7EC28F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AB4EFCC-64D6-46F2-B87C-3CF2B7EC28F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94DAC84C-0475-4B94-927E-112409A98F1D}
+	EndGlobalSection
+EndGlobal
